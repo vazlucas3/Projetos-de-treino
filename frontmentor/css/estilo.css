@@ -1,0 +1,81 @@
+*{
+    margin: 0;
+    padding: 0;
+
+}
+.container{/*editei  container*/
+    background: #c1a010;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;  
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 1.2em;
+    
+}
+.centro{/*editei  caixa*/
+    background: #fff;
+    width: 500px;
+    height: 700px;
+    border: 1px solid #000;
+    border-radius: 20px ;
+    box-shadow: 10px 10px 0 0 black;
+
+}
+.centro h4{
+    margin: 20px 0 5px 30px;
+    color: #000;
+}
+
+
+.imagem1{/*editei  imagem*/
+    width: 440px;
+    height: 270px;
+    border-radius: 10%;
+    margin: 20px 30px 5px 30px;
+    
+}
+button{/*editei  botao*/
+    background: rgb(226, 208, 12);
+    width: 100px;
+    height: 40px;
+    border-radius: 10px;
+    margin: 10px 0 5px 30px;
+    border: none;
+    cursor: pointer;
+}
+.text{
+    margin: 30px 0 0 30px;
+    color: #000;
+    font-size: 0.9em;
+}
+.text p{
+    margin-top: 5px;
+    color: #373535;
+    font-size: 1.2em;
+    line-height: 1.5em;
+    opacity: 0.8;
+}
+.rodape{
+    margin: 40px 0 0 30px;
+    clear: both;
+    border-radius: 20px;
+    display: flex;
+    align-items: left;
+
+    
+}
+.rodape h3{
+    margin: 15px 0 5px 15px;
+    color: #000;
+    font-size: 1.2em; 
+}
+
+.rodape img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    float: left;
+}
